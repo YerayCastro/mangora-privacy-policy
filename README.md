@@ -1,0 +1,1 @@
+# mangora-privacy-policy
